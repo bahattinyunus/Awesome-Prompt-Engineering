@@ -339,3 +339,7 @@ Before contributing, please take a moment to review our [contribution guidelines
 <h6 align="center">
 <small><small>Image Source: docs.cohere.ai </small> </small>
 </h6>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
